@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="ko" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>BASTTIE · 첫걸음 (First Step) — 07:00 기상 허브</title>
+  <meta name="description" content="BASTTIE(바스티) 싱글 앨범 〈첫걸음 (First Step)〉 공식 MV와 매일 오전 7시 기상 카운트다운, 기상 타이머, 앨범 정보를 담은 비공식 팬 허브.">
+  <meta name="theme-color" content="#04060f">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%2358f0ff'/%3E%3Cstop offset='.5' stop-color='%23b79cff'/%3E%3Cstop offset='1' stop-color='%23ffc266'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='%23050918'/%3E%3Cpath d='M14 40V24M23 46V18M32 38V26M41 44V20M50 36V28' stroke='url(%23g)' stroke-width='5' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Noto+Sans+KR:wght@400;500;700;900&display=swap">
+  <link rel="stylesheet" href="./styles.css">
+  <noscript><style>.reveal{opacity:1 !important;transform:none !important}</style></noscript>
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('basttie_theme_v1');
+        if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t);
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">본문으로 건너뛰기</a>
+
+  <!-- 배경 오로라 -->
+  <div class="bg-aurora" aria-hidden="true">
+    <span class="blob blob-cyan"></span>
+    <span class="blob blob-lav"></span>
+    <span class="blob blob-amber"></span>
+    <span class="bg-grid"></span>
+  </div>
+
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner">
+      <a class="brand" href="#top" aria-label="BASTTIE 첫걸음 홈으로">
+        <span class="brand-eq" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
+        <span class="brand-text">
+          <strong>BASTTIE</strong>
+          <small>FIRST STEP</small>
+        </span>
+      </a>
+
+      <nav class="nav" id="primaryNav" aria-label="주요 메뉴">
+        <a href="#mv">MV</a>
+        <a href="#wake">기상 허브</a>
+        <a href="#album">앨범</a>
+        <a href="#members">멤버</a>
+        <a href="#credits">크레딧</a>
+        <a href="#links">공식 링크</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn theme-toggle" id="themeToggle" type="button" aria-label="라이트 모드로 전환" aria-pressed="false" title="라이트/다크 전환">
+          <svg class="ico-sun" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M18.7 5.3l-1.6 1.6M6.9 17.1l-1.6 1.6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+          <svg class="ico-moon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M20.2 14.6A8.5 8.5 0 0 1 9.4 3.8a8.5 8.5 0 1 0 10.8 10.8Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+        </button>
+        <button class="icon-btn menu-toggle" id="menuToggle" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="primaryNav">
+          <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ================= HERO ================= -->
+    <section class="hero" id="top">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <span class="pill-badge reveal">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            SINGLE ALBUM · FIRST STEP · 2025.10.13
+          </span>
+
+          <h1 class="hero-title reveal">
+            <span class="ht-artist">BASTTIE</span>
+            <span class="ht-song">첫걸음 <em>(First Step)</em></span>
+          </h1>
+
+          <p class="hero-slogan reveal">ONE MORE STEP, ONE BY ONE</p>
+
+          <p class="hero-desc reveal">
+            자신만의 길을 찾아 나서는 모두에게 보내는 용기의 첫 걸음.
+            강렬한 드럼 비트와 거친 기타, 그와 대비되는 밝고 뻗은 멜로디가
+            두려움 없이 한 발짝 더 내딛어도 괜찮다고 말을 건넨다.
+          </p>
+
+          <div class="hero-cta reveal">
+            <button class="btn btn-primary" id="heroPlay" type="button">
+              <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg>
+              지금 MV 재생
+            </button>
+            <a class="btn btn-ghost" href="https://www.youtube.com/watch?v=pOKHcz1TM3M" target="_blank" rel="noopener noreferrer">
+              유튜브에서 직접 열기
+              <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path d="M8 16 16 8M9.5 8H16v6.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+            <a class="btn btn-ghost" href="https://linktr.ee/BASTTIE" target="_blank" rel="noopener noreferrer">
+              스트리밍 허브
+              <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path d="M8 16 16 8M9.5 8H16v6.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </div>
+
+          <div class="hero-live reveal" aria-live="off">
+            <span class="live-label"><span class="pulse-dot tiny" aria-hidden="true"></span> 다음 오전 7:00 기상까지</span>
+            <strong class="live-count" id="heroCountdown">--:--:--</strong>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal" aria-hidden="true">
+          <div class="orbit">
+            <div class="disc">
+              <div class="disc-ring"></div>
+              <div class="disc-face">
+                <span class="disc-top">BASTTIE · 1ST SINGLE</span>
+                <span class="disc-num">01</span>
+                <span class="disc-title">FIRST STEP</span>
+                <div class="disc-eq"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+              </div>
+            </div>
+            <span class="float-chip chip-a">2025.10.13</span>
+            <span class="float-chip chip-b">3 TRACKS</span>
+            <span class="float-chip chip-c">07:00 WAKE-UP</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero-fade" aria-hidden="true"></div>
+    </section>
+
+    <!-- ================= MV ================= -->
+    <section class="section" id="mv">
+      <div class="container">
+        <header class="section-head reveal">
+          <span class="eyebrow">OFFICIAL MUSIC VIDEO</span>
+          <h2>공식 <span class="grad-text">뮤직비디오</span></h2>
+          <p class="section-lead">서로 다른 공간에서 시작해 하나로 모여 걸음을 맞추는 다섯 멤버의 첫 장면.</p>
+        </header>
+
+        <div class="mv-card glass reveal">
+          <div class="mv-stage" id="mvStage">
+            <div class="mv-poster" id="mvPoster">
+              <span class="poster-tag">BASTTIE · 1ST SINGLE</span>
+              <span class="poster-title">FIRST<br>STEP</span>
+              <span class="poster-sub">첫걸음 · Official MV</span>
+              <button class="play-orb" id="mvPlay" type="button" aria-label="공식 MV 재생">
+                <svg viewBox="0 0 24 24" width="34" height="34" aria-hidden="true"><path d="M8.5 5.2v13.6l11.2-6.8z" fill="currentColor"/></svg>
+              </button>
+            </div>
+          </div>
+
+          <div class="mv-meta">
+            <div class="mv-meta-text">
+              <h3>BASTTIE(바스티) '첫걸음 (First Step)' Official MV</h3>
+              <p class="mv-note">
+                <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 11v5.5M12 7.5v.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                <span>브라우저 정책상 자동 재생이 제한될 수 있어요. <strong>‘지금 MV 재생’</strong>을 누르면 바로 재생됩니다.</span>
+              </p>
+            </div>
+            <div class="mv-actions">
+              <button class="btn btn-primary btn-sm" id="mvPlayBtn" type="button">
+                <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg>
+                지금 MV 재생
+              </button>
+              <a class="btn btn-ghost btn-sm" href="https://www.youtube.com/watch?v=pOKHcz1TM3M" target="_blank" rel="noopener noreferrer">
+                유튜브에서 직접 열기
+                <svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M8 16 16 8M9.5 8H16v6.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= WAKE HUB ================= -->
+    <section class="section" id="wake">
+      <div class="container">
+        <header class="section-head reveal">
+          <span class="eyebrow">07:00 WAKE-UP HUB</span>
+          <h2>매일 아침 <span class="grad-text">07:00</span> 기상 허브</h2>
+          <p class="section-lead">한국 시각(KST) 기준 실시간 시계와 다음 오전 7시까지의 카운트다운, 기상 체크, 타이머를 한곳에.</p>
+        </header>
+
+        <!-- 시계 + 카운트다운 -->
+        <div class="clock-card glass reveal">
+          <div class="clock-split">
+            <div class="clock-block">
+              <span class="card-label"><span class="pulse-dot tiny" aria-hidden="true"></span> NOW · KST</span>
+              <div class="clock-time" id="kstClock" aria-live="off">--:--:--</div>
+              <div class="clock-date" id="kstDate">불러오는 중…</div>
+            </div>
+            <div class="clock-divider" aria-hidden="true"></div>
+            <div class="clock-block countdown-block">
+              <span class="card-label">⏰ NEXT WAKE-UP · 오전 7:00까지</span>
+              <div class="countdown" id="wakeCountdown" aria-live="off">
+                <div class="cd-group"><span class="cd-num" id="cdH">00</span><span class="cd-unit">시간</span></div>
+                <span class="cd-colon" aria-hidden="true">:</span>
+                <div class="cd-group"><span class="cd-num" id="cdM">00</span><span class="cd-unit">분</span></div>
+                <span class="cd-colon" aria-hidden="true">:</span>
+                <div class="cd-group"><span class="cd-num" id="cdS">00</span><span class="cd-unit">초</span></div>
+              </div>
+              <div class="wake-progress" aria-hidden="true"><span id="wakeProgress"></span></div>
+            </div>
+          </div>
+
+          <div class="check-strip">
+            <button class="check-btn" id="wakeCheckBtn" type="button">
+              <span class="check-ico" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="18" height="18"><path d="M5 12.5l4.3 4.3L19 7" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+              <span id="wakeCheckLabel">오늘 7시 기상 체크</span>
+            </button>
+
+            <div class="wake-stats">
+              <div class="stat">
+                <span class="stat-label">연속 기상</span>
+                <strong class="stat-value"><span id="streakNum">0</span><small>일</small> <span class="fire" aria-hidden="true">🔥</span></strong>
+              </div>
+              <div class="stat">
+                <span class="stat-label">총 기상 횟수</span>
+                <strong class="stat-value"><span id="totalNum">0</span><small>회</small></strong>
+              </div>
+              <button class="reset-wake" id="wakeResetBtn" type="button" hidden>기록 초기화</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- 타이머 + 다짐 -->
+        <div class="hub-grid">
+          <article class="timer-card glass reveal" id="timerCard">
+            <div class="timer-head">
+              <span class="card-label">⏱ 기상 · 낮잠 타이머</span>
+              <div class="seg" role="tablist" aria-label="타이머 종류">
+                <button class="seg-btn is-active" type="button" role="tab" aria-selected="true" data-mode="wake" id="modeWake">☀️ 기상 타이머</button>
+                <button class="seg-btn" type="button" role="tab" aria-selected="false" data-mode="nap" id="modeNap">😴 낮잠 타이머</button>
+              </div>
+            </div>
+
+            <div class="preset-row" role="group" aria-label="타이머 시간 선택">
+              <button class="chip preset-chip" type="button" data-min="5">5분</button>
+              <button class="chip preset-chip" type="button" data-min="10">10분</button>
+              <button class="chip preset-chip is-active" type="button" data-min="15">15분</button>
+              <button class="chip preset-chip" type="button" data-min="30">30분</button>
+              <span class="custom-wrap">
+                <input class="custom-input" id="customMin" type="number" inputmode="numeric" min="1" max="180" placeholder="직접 입력" aria-label="커스텀 시간(분)">
+                <button class="chip chip-apply" id="customApply" type="button">분 설정</button>
+              </span>
+            </div>
+
+            <div class="timer-display" id="timerDisplay" aria-live="off">15:00</div>
+            <p class="timer-status" id="timerStatus">☀️ 기상 타이머 · 15분 후 차임이 울려요</p>
+
+            <div class="timer-controls">
+              <button class="btn btn-primary" id="timerStart" type="button">
+                <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg>
+                <span id="timerStartLabel">시작</span>
+              </button>
+              <button class="btn btn-ghost" id="timerReset" type="button">
+                <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M5 12a7 7 0 1 0 2.2-5.1M5 4.5v3.8h3.8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                초기화
+              </button>
+              <button class="btn btn-ghost" id="chimeTest" type="button" aria-label="알림음 미리 듣기">
+                <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M6 17h12l-1.5-2.2V10a4.5 4.5 0 0 0-9 0v4.8L6 17ZM10.2 19.5a2 2 0 0 0 3.6 0" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                알림음
+              </button>
+            </div>
+          </article>
+
+          <article class="memo-card glass reveal">
+            <label class="card-label" for="memoInput">✍️ 내 기상 한 줄 다짐</label>
+            <textarea class="memo-input" id="memoInput" rows="4" maxlength="80" placeholder="예: 오늘도 한 걸음씩, ONE MORE STEP"></textarea>
+            <div class="memo-foot">
+              <span id="memoCount">0 / 80</span>
+              <span class="memo-status" id="memoStatus">이 브라우저에 자동 저장</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= ALBUM ================= -->
+    <section class="section" id="album">
+      <div class="container">
+        <header class="section-head reveal">
+          <span class="eyebrow">THE 1ST SINGLE ALBUM</span>
+          <h2><span class="grad-text">First Step</span> · 첫걸음</h2>
+          <p class="section-lead">BASTTIE(바스티)가 다섯 멤버로 완성한 첫 싱글 앨범.</p>
+        </header>
+
+        <div class="album-grid">
+          <div class="album-cover glass reveal" aria-hidden="true">
+            <div class="cover-art">
+              <span class="cover-top">BASTTIE</span>
+              <span class="cover-main">FIRST<br>STEP</span>
+              <span class="cover-kr">첫걸음</span>
+              <span class="cover-date">2025.10.13</span>
+              <span class="cover-ring"></span>
+            </div>
+          </div>
+
+          <div class="album-info reveal">
+            <div class="album-facts glass">
+              <div class="fact"><span>발매일</span><strong>2025.10.13</strong></div>
+              <div class="fact"><span>포맷</span><strong>싱글 앨범</strong></div>
+              <div class="fact"><span>기획</span><strong>Titan Culture</strong></div>
+              <div class="fact"><span>유통</span><strong>뮤직카로마</strong></div>
+            </div>
+            <p class="album-desc">
+              BASTTIE는 ‘Bastard Teens In Everywhere’의 약어로, 어디에나 있을 법한 장난스럽지만 귀여운 악동 같은 매력을 담고 있다.
+              〈첫걸음 (First Step)〉은 각자의 자리에서 첫발을 떼려는 이들에게 “두려움 없이 한 발짝 더” 나아가도 괜찮다는 용기를 전하는 곡이다.
+              타이틀곡을 비롯해 일본어 버전과 인스트루멘털까지, 세 가지 버전으로 만난다.
+            </p>
+          </div>
+        </div>
+
+        <div class="track-list">
+          <article class="track-card glass reveal">
+            <span class="track-num">01</span>
+            <div class="track-body">
+              <span class="track-tag tag-title">TITLE</span>
+              <h3>첫걸음 (First Step)</h3>
+              <p>강렬한 드럼 비트와 거친 기타, 밝게 뻗은 멜로디</p>
+            </div>
+            <span class="track-time">3:27</span>
+          </article>
+          <article class="track-card glass reveal">
+            <span class="track-num">02</span>
+            <div class="track-body">
+              <span class="track-tag tag-jp">JAPANESE VER.</span>
+              <h3>첫걸음 (First Step) (Japanese Ver.)</h3>
+              <p>첫걸음을 일본어로 담은 버전</p>
+            </div>
+            <span class="track-time" aria-hidden="true">♪</span>
+          </article>
+          <article class="track-card glass reveal">
+            <span class="track-num">03</span>
+            <div class="track-body">
+              <span class="track-tag tag-inst">INST.</span>
+              <h3>첫걸음 (First Step) (Inst.)</h3>
+              <p>보컬 없이 비트와 멜로디만으로 듣는 버전</p>
+            </div>
+            <span class="track-time" aria-hidden="true">♪</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= MEMBERS ================= -->
+    <section class="section" id="members">
+      <div class="container">
+        <header class="section-head reveal">
+          <span class="eyebrow">5 MEMBERS · ONE TEAM</span>
+          <h2>다섯 멤버, <span class="grad-text">다섯 걸음</span></h2>
+          <p class="section-lead">엠버 · 보름 · 디르 · 까미 · 신뇽. 각자의 박자로 모여 하나의 팀이 됐다.</p>
+        </header>
+
+        <div class="member-grid">
+          <article class="member-card glass reveal accent-amber">
+            <span class="member-idx">MEMBER 01</span>
+            <div class="member-avatar"><span>AM</span></div>
+            <h3>엠버</h3>
+            <p class="member-en">AMBER</p>
+            <span class="member-bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
+          </article>
+          <article class="member-card glass reveal accent-cyan">
+            <span class="member-idx">MEMBER 02</span>
+            <div class="member-avatar"><span>BO</span></div>
+            <h3>보름</h3>
+            <p class="member-en">BOREUM</p>
+            <span class="member-bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
+          </article>
+          <article class="member-card glass reveal accent-lav">
+            <span class="member-idx">MEMBER 03</span>
+            <div class="member-avatar"><span>DI</span></div>
+            <h3>디르</h3>
+            <p class="member-en">DIR</p>
+            <span class="member-bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
+          </article>
+          <article class="member-card glass reveal accent-pink">
+            <span class="member-idx">MEMBER 04</span>
+            <div class="member-avatar"><span>KK</span></div>
+            <h3>까미</h3>
+            <p class="member-en">KKAMI</p>
+            <span class="member-bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
+          </article>
+          <article class="member-card glass reveal accent-mint">
+            <span class="member-idx">MEMBER 05</span>
+            <div class="member-avatar"><span>SH</span></div>
+            <h3>신뇽</h3>
+            <p class="member-en">SHINNYONG</p>
+            <span class="member-bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CREDITS + LINKS ================= -->
+    <section class="section" id="credits">
+      <div class="container">
+        <header class="section-head reveal">
+          <span class="eyebrow">ALBUM CREDITS</span>
+          <h2>공식 <span class="grad-text">크레딧</span></h2>
+          <p class="section-lead">〈첫걸음 (First Step)〉을 만든 사람들.</p>
+        </header>
+
+        <div class="credits-card glass reveal">
+          <div class="credit-row"><span class="credit-role">Composed by</span><span class="credit-name">Luca, Mantlegen, Ruv Vallan</span></div>
+          <div class="credit-row"><span class="credit-role">Arranged by</span><span class="credit-name">Mantlegen</span></div>
+          <div class="credit-row"><span class="credit-role">Mix &amp; Mastered by</span><span class="credit-name">홍승현 @ Vibe studio 606</span></div>
+          <div class="credit-row"><span class="credit-role">Vocal Direction by</span><span class="credit-name">Madol</span></div>
+          <div class="credit-row"><span class="credit-role">Recording Engineer by</span><span class="credit-name">Lavii</span></div>
+          <div class="credit-row"><span class="credit-role">Choreography by</span><span class="credit-name">2nduncle, Bero, Amber</span></div>
+          <div class="credit-row"><span class="credit-role">Album Art by</span><span class="credit-name">Hacony</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= LINKS ================= -->
+    <section class="section" id="links">
+      <div class="container">
+        <header class="section-head reveal">
+          <span class="eyebrow">OFFICIAL LINKS</span>
+          <h2>공식 링크 <span class="grad-text">모아보기</span></h2>
+          <p class="section-lead">공식 사이트와 스트리밍 서비스에서 BASTTIE의 첫걸음을 만나 보세요.</p>
+        </header>
+
+        <div class="link-grid">
+          <a class="link-card glass reveal" href="https://www.basttie-official.com/music" target="_blank" rel="noopener noreferrer">
+            <span class="link-ico ico-site" aria-hidden="true">B</span>
+            <span class="link-text"><strong>공식 사이트</strong><small>basttie-official.com</small></span>
+            <svg class="link-arrow" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M8 16 16 8M9.5 8H16v6.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <a class="link-card glass reveal" href="https://linktr.ee/BASTTIE" target="_blank" rel="noopener noreferrer">
+            <span class="link-ico ico-tree" aria-hidden="true">L</span>
+            <span class="link-text"><strong>Linktree</strong><small>linktr.ee/BASTTIE</small></span>
+            <svg class="link-arrow" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M8 16 16 8M9.5 8H16v6.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <a class="link-card glass reveal" href="https://www.youtube.com/watch?v=pOKHcz1TM3M" target="_blank" rel="noopener noreferrer">
+            <span class="link-ico ico-yt" aria-hidden="true">▶</span>
+            <span class="link-text"><strong>YouTube MV</strong><small>첫걸음 (First Step) Official MV</small></span>
+            <svg class="link-arrow" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M8 16 16 8M9.5 8H16v6.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <a class="link-card glass reveal" href="https://music.bugs.co.kr/album/20760443" target="_blank" rel="noopener noreferrer">
+            <span class="link-ico ico-bugs" aria-hidden="true">b</span>
+            <span class="link-text"><strong>Bugs</strong><small>First Step 앨범 듣기</small></span>
+            <svg class="link-arrow" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M8 16 16 8M9.5 8H16v6.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <a class="link-card glass reveal" href="https://www.genie.co.kr/detail/albumInfo?axnm=86784830" target="_blank" rel="noopener noreferrer">
+            <span class="link-ico ico-genie" aria-hidden="true">G</span>
+            <span class="link-text"><strong>Genie</strong><small>First Step 앨범 듣기</small></span>
+            <svg class="link-arrow" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M8 16 16 8M9.5 8H16v6.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= OUR RHYTHM ================= -->
+    <section class="section rhythm-section" id="rhythm">
+      <div class="container">
+        <div class="rhythm-card glass reveal">
+          <div class="rhythm-head">
+            <span class="eyebrow">OUR RHYTHM</span>
+            <h2>우리의 박자</h2>
+          </div>
+          <div class="rhythm-grid">
+            <div class="rhythm-badge">
+              <span class="rb-icon" aria-hidden="true">🌙</span>
+              <div class="rb-text">
+                <strong>밤 11:59 새해</strong>
+                <small>2027 새해 첫 박자</small>
+              </div>
+              <span class="rb-dday" id="dNewYear">D-3</span>
+            </div>
+            <div class="rhythm-badge">
+              <span class="rb-icon" aria-hidden="true">🎂</span>
+              <div class="rb-text">
+                <strong>2027-01-13 생일</strong>
+                <small>다음 생일까지</small>
+              </div>
+              <span class="rb-dday" id="dBirthday">D-15</span>
+            </div>
+            <div class="rhythm-badge">
+              <span class="rb-icon" aria-hidden="true">⏰</span>
+              <div class="rb-text">
+                <strong>매일 아침 7시</strong>
+                <small>오늘의 첫걸음</small>
+              </div>
+              <span class="rb-dday rb-live" id="rhythm7">--:--:--</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-eq small" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
+        <strong>BASTTIE · FIRST STEP</strong>
+      </div>
+      <p class="footer-note">
+        이 페이지는 팬이 만든 비공식 페이지입니다. 가사 전문은 수록하지 않았으며,
+        모든 음원·영상·상표의 권리는 원저작권자(Titan Culture · 뮤직카로마 등)에게 있습니다.
+      </p>
+      <p class="footer-copy">ONE MORE STEP, ONE BY ONE.</p>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>
